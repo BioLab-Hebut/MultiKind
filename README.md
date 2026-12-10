@@ -80,9 +80,5 @@ For ATAC, prepare TF-IDF/LSI before training. For RNA, normalize/filter features
 
 The main output keys added by training are `obsm["emb"]`, `obsm["co_emb"]`, and `obsm["emb_fused"]`. Trajectory inference additionally requires a cluster/domain label in `obs` and a spatial adjacency matrix; see the quickstart for the call pattern.
 
-## Scope and data
 
-This repository snapshot includes source code only. Original experimental datasets and derived outputs are not copied here; obtain data from their source and confirm redistribution permissions before publishing or sharing them. The excluded notebooks and repeated experiment variants remain unchanged in the original project directory.
-
-No license was present in the source project, so this curated snapshot does not invent one. Add the license and citation metadata that match the authorship and publication terms before making the GitHub repository public.
 
