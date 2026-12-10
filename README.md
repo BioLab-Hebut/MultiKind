@@ -1,8 +1,6 @@
 # MultiKind
 
-**MultiKind** is a spatial multi-omics integration and trajectory-inference codebase. This curated repository contains the model and its required modules, a small synthetic RNA+ATAC quickstart, and the optional metric utilities. Repetitive parameter sweeps, intermediate notebooks, local paths, and large experimental input/output files are intentionally excluded.
-
-> The quickstart creates synthetic data in memory. It is a software smoke example, not a reproduction of any biological result.
+**MultiKind** is a spatial multi-omics integration and trajectory-inference codebase. This curated repository contains the model and its required modules, a small synthetic RNA+ATAC quickstart, and the optional metric utilities.
 
 ## Contents
 
@@ -13,7 +11,7 @@
 | `model.py`, `GAT.py` | Encoder, graph-attention layers, and losses |
 | `CCAFS.py` | Cross-modality alignment and fusion |
 | `traj.py` | Asymmetric multi-omics trajectory inference |
-| `utils.py` | Optional clustering helpers; Mclust calls require R, `mclust`, and `rpy2` |
+| `utils.py` | Optional clustering helpers |
 | `metric.py` | Spatial clustering and integration metrics |
 | `examples/quickstart_synthetic.py` | One self-contained synthetic training and trajectory example |
 
