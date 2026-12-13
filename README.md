@@ -1,6 +1,9 @@
 # MultiKind
 
 **MultiKind** is a spatial multi-omics integration and trajectory-inference codebase. This curated repository contains the model and its required modules, a small synthetic RNA+ATAC quickstart, and the optional metric utilities.
+## Model overview
+
+[![MultiKind model](./MultiKind_model.png)](./MultiKind_model.pdf)
 
 ## Contents
 
